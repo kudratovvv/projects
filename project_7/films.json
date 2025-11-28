@@ -1,0 +1,1308 @@
+{
+    "data": {
+        "aggregations": {
+            "pageInfo": {
+                "hasNextPage": true,
+                "endCursor": "YXJyYXljb25uZWN0aW9uOjI0",
+                "__typename": "PageInfo"
+            },
+            "edges": [
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTEzNTgwMg",
+                        "aggregationId": "QWdncmVnYXRpb246NTEzNTgwMg",
+                        "name": "Vrána",
+                        "originalName": "Vrána",
+                        "availableFrom": 1759089600000,
+                        "availableTo": 1760833500000,
+                        "description": "Akční film USA (1994). Láska je věčná. Kultovní americký film o pomstě ze záhrobí, během jehož natáčení tragicky zahynul představitel hlavní role Brandon Lee.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/110188003/categories/img/sizes/300x169/canvas/300x169/110188003.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759092000.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759091400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759092300.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759089900.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759092600.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 83,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDc2NTE3",
+                                        "audience": "OVER_18",
+                                        "genres": [
+                                            "Akční"
+                                        ],
+                                        "playTime": 5700000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTExMjI4NQ",
+                        "aggregationId": "QWdncmVnYXRpb246NTExMjI4NQ",
+                        "name": "Admirál",
+                        "originalName": "Admirál",
+                        "availableFrom": 1758677700000,
+                        "availableTo": 1759894500000,
+                        "description": "Dobrodružný film Niz. (2015). Když mladý nizozemský stát, stojící na prahu občanské války, napadne Anglie společně s Francií, najde se pouze jediný člověk, kterému lze svěřit velení holandské flotily. Je to Michiel de Ruyter, který vešel do světové historie, a zejména do dějin námořních bitev, jako jeden z největších admirálů vůbec.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109700969/categories/img/sizes/300x169/canvas/300x169/109700969.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758680400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758678600.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758680700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758679800.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758679500.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 81,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDQ2MTI4",
+                                        "audience": "OVER_18",
+                                        "genres": [
+                                            "Dobrodružný"
+                                        ],
+                                        "playTime": 7200000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTEzMTI4MQ",
+                        "aggregationId": "QWdncmVnYXRpb246NTEzMTI4MQ",
+                        "name": "Resident Evil: Zánik",
+                        "originalName": "Resident Evil: Zánik",
+                        "availableFrom": 1759003200000,
+                        "availableTo": 1760655000000,
+                        "description": "Akční fantasy thriller Fr./USA/VB/Rak./N (2007). Poté, co T-vir unikl z přísně tajných podzemních laboratoří podniku nazývajícího se Ochranným štítem a zničil město Racoon City, šíří se nezastavitelnou rychlostí dále, pustoší po celé zeměkouli a vyhubí značnou část lidstva. Jednou z přeživších je Alice , která byla dříve pokusnou osobou. Při experimentech, které na ní byly prováděny, se pod vlivem T-viru změnily její geny, a tak získala nadlidskou sílu a nadpřirozené schopnosti. Nyní se zaměřuje na jediný cíl: Musí pomoci těm, co přežili apokalypsu, a srovnat nebezpečný podnik se zemí.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/110090067/categories/img/sizes/300x169/canvas/300x169/110090067.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759003500.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759004100.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759004700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759005000.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1759003800.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 78,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDcwNjM5",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Fantasy",
+                                            "Thriller",
+                                            "Akční"
+                                        ],
+                                        "playTime": 5400000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTEwMjg1MQ",
+                        "aggregationId": "QWdncmVnYXRpb246NTEwMjg1MQ",
+                        "name": "Superpolda",
+                        "originalName": "Superpolda",
+                        "availableFrom": 1758442200000,
+                        "availableTo": 1760106000000,
+                        "description": "Akční komedie USA (1980). Dave Speed je obyčejný policajt v malém městě, kde řeší zásadně banální případy. Jednoho dne však dojde k něčemu zvláštnímu. Pří výkonu služby v terénu je Dave vystaven radioaktivnímu záření. To na něj však nemá smrtelné účinky, ale naopak! Obdaří ho superschopnostmi, takže Dave najednou ovládá předměty silou své vůle a daří se mu řešit spoustu neobjasněných případů. A skok z mrakodrapu? Pro superpoldu žádný problém! Ale jak už to tak bývá, nic není jednoduché, věci se pořádně zamotají a Dave bude mít co dělat, aby vše urovnal. A vy se u toho pořádně zasmějete!",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109799247/categories/img/sizes/112x200/canvas/112x200/109799247.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758444600.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758442500.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758444300.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758445200.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758444000.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 77,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDY0NzI1",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Akční",
+                                            "Komedie"
+                                        ],
+                                        "playTime": 6300000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NDMxNjM4MA",
+                        "aggregationId": "QWdncmVnYXRpb246NDMxNjM4MA",
+                        "name": "Superpolicajti z Miami",
+                        "originalName": "Superpolicajti z Miami",
+                        "availableFrom": 1758965700000,
+                        "availableTo": 1760712600000,
+                        "description": "Akční komedie It. (1985). V SUPER POLICAJTECH Z MIAMI se setkáme s našimi hrdiny , tentokráte v rolích dvou odvážných bojovníků se zločinem, kteří jsou na stopě 20 milionů dolarů, které byly před několika lety ukradeny při vloupání. Při hledání peněz - a zloděje - , při čemž jim samozřejmě trochu pomáhají i dvě krásné dívky, nesmí chybět vražda, nelítostné rvačky a děsný blázinec!",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/110139125/categories/img/sizes/300x169/canvas/300x169/110139125.jpg",
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 75,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDg4ODk0",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Akční",
+                                            "Komedie"
+                                        ],
+                                        "playTime": 6000000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTEyNjcyMw",
+                        "aggregationId": "QWdncmVnYXRpb246NTEyNjcyMw",
+                        "name": "Síť",
+                        "originalName": "Síť",
+                        "availableFrom": 1758904200000,
+                        "availableTo": 1760545800000,
+                        "description": "Akční film USA (1995). Angela Bennettová je půvabná mladá žena. V Los Angeles, kde už pár let bydlí, ji však vůbec nikdo nezná: její vášnivou posedlostí je totiž počítač, před jehož obrazovkou tráví všechen svůj čas. Jeho prostřednictvím si objednává pizzu i teplo domácího krbu, v počítačové síti si našla zábavu i přátele. Ale i špičkové computerové odbornice si jednou za čas chtějí udělat prázdniny. Výlet do Mexika a vášnivá plážová romance se sympatickým Jackem Devlinem se však rychle změní ve strašnou noční můru. Angela se ocitne ve světě, kde není naprosto nic jisté - ani to, jak se vlastně sama jmenuje. Počítače tady totiž nejsou jen od toho, aby lidem ulehčovaly život. Mohou sloužit také rafinovaným zločincům, kteří hodlají ovládnout svět velkého byznysu. A mohou být i k tomu, aby jedna příliš zvědavá mladá žena byla vymazána ze světa. Angela se s tím nehodlá smířit, ale každý, kdo jí chce pomoci, vzápětí umírá. Ještě před chvílí něžný milenec, teď ďábelský zabiják Jack Devlin je jí totiž v patách... Nastává boj, v němž odhodlaná žena musí uplatnit všechnu svou inteligenci a odvahu, aby uhájila svou identitu i holý život. NO_CATCHUP7.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/110041085/categories/img/sizes/112x200/canvas/112x200/110041085.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758906000.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758906600.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758906300.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758905700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758905400.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 75,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDgyNjc4",
+                                        "audience": "OVER_18",
+                                        "genres": [
+                                            "Akční"
+                                        ],
+                                        "playTime": 6900000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTA1MTY5Nw",
+                        "aggregationId": "QWdncmVnYXRpb246NTA1MTY5Nw",
+                        "name": "Angel II",
+                        "originalName": "Angel II",
+                        "availableFrom": 1758083741000,
+                        "availableTo": 1759989933000,
+                        "description": "Soud. Akční fantastický seriál USA (1999-2004). Potřebujete pomoc? Už dál nehledejte. Prokletý upír Angel a jeho agentura jsou pro vás ti praví!",
+                        "type": "SERIES",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": null,
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 74,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "__typename": "SeriesAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246Mzk1MDU0OA",
+                        "aggregationId": "QWdncmVnYXRpb246Mzk1MDU0OA",
+                        "name": "Angel III",
+                        "originalName": "Angel III",
+                        "availableFrom": 1758463949000,
+                        "availableTo": 1760940300000,
+                        "description": "Bušení srdce. Akční fantastický seriál USA (1999-2004). Potřebujete pomoc? Už dál nehledejte. Prokletý upír Angel a jeho agentura jsou pro vás ti praví!",
+                        "type": "SERIES",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": null,
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 74,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "__typename": "SeriesAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTExMjI4Mg",
+                        "aggregationId": "QWdncmVnYXRpb246NTExMjI4Mg",
+                        "name": "Bláznivý příběh Robina Hooda",
+                        "originalName": "Bláznivý příběh Robina Hooda",
+                        "availableFrom": 1758639000000,
+                        "availableTo": 1760266800000,
+                        "description": "Dobrodružná komedie Fr./USA (1993). Historii Robina Hooda všichni známe: zlý princ Jan utlačuje ubohý lid, zatímco dobrý král Richard bojuje ve Svaté zemi na straně křižáků. Robin oloupí daňové výběrčí, vyhraje závody v lukostřelbě, přemůže šerifa a zachrání nádhernou pannu jménem Marian. V této verzi filmového zpracování ovšem obohacuje Mel Brooks známý příběh o vlastní stylové prvky, čímž vlastně vytváří parodii na dobrodružný a romantický filmový žánr. Zároveň si také jaksi všeobecně střílí z představy, že po hlubokých hvozdech pobíhají mužové ve fuseklích.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109894594/categories/img/sizes/300x169/canvas/300x169/109894594.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758641700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758640500.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758640200.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758640800.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758641400.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 73,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDc2NTEx",
+                                        "audience": "OVER_12",
+                                        "genres": [
+                                            "Dobrodružný",
+                                            "Komedie"
+                                        ],
+                                        "playTime": 6300000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTExMjI4NA",
+                        "aggregationId": "QWdncmVnYXRpb246NTExMjI4NA",
+                        "name": "Štvanec",
+                        "originalName": "Štvanec",
+                        "availableFrom": 1758657600000,
+                        "availableTo": 1760394300000,
+                        "description": "Akční drama USA (2003).",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109943044/categories/img/sizes/113x200/canvas/113x200/109943044.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758660300.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758658800.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758659700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758659100.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758658500.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 72,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDgyNjgy",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Akční",
+                                            "Drama"
+                                        ],
+                                        "playTime": 5400000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NDI0OTgzMQ",
+                        "aggregationId": "QWdncmVnYXRpb246NDI0OTgzMQ",
+                        "name": "Chaos",
+                        "originalName": "Chaos",
+                        "availableFrom": 1759170000000,
+                        "availableTo": 1760916600000,
+                        "description": "Sci-fi film USA (2021). V roce 2258 byli kolonisté planety Nový svět postiženi stavem zvaným Hluk, který způsobuje, že každý vidí a slyší vaše myšlenky. Kolonisté byli také zapleteni do vleklé války s původními humanoidními druhy, označovanými jako Spackle. V této válce byly zabity všechny ženy. A v tomto nebezpečném světě nouzově přistane, se svou vesmírnou lodí, mladá dívka Viola...\n\nV roce 2258 n. l. byli kolonisté planety Nový svět, tedy všichni lidé, postiženi stavem zvaným Hluk, který způsobuje, že každý vidí a slyší vaše myšlenky. Kolonisté byli také zapleteni do vleklé války s původními humanoidními druhy, označovanými jako Spackle. V této válce byly zdánlivě pobity všechny ženy, zatímco část mužů přežila. Todd Hewitt žije v Prentisstownu se svými adoptivními otci, Benem Moorem a Cillianem Boydem. Mezi další obyvatele patří také kazatel Aaron, starosta města David Prentiss a jeho syn Davy. Prentiss se naučil ovládat svůj Hluk, takže jeho myšlenky nejsou zcela veřejné. K planetě mířící vesmírná loď, aby ji prozkoumala. Loď ale havaruje a nehodu přežije jen dívka Viola. Todd pracující v lese nalézá trosky lodi a následně i Violu, která před ním uteče. Todd se vrací do města, aby to sdělil starostovi a snaží se před ostatními mlčet, ale všichni slyší a vidí jeho myšlenky….",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/110236311/categories/img/sizes/300x169/canvas/300x169/110236311.jpg",
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 72,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDgyNjgw",
+                                        "audience": "OVER_18",
+                                        "genres": [
+                                            "Krimi",
+                                            "Akční",
+                                            "Drama"
+                                        ],
+                                        "playTime": 6000000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NDY1ODI2Mw",
+                        "aggregationId": "QWdncmVnYXRpb246NDY1ODI2Mw",
+                        "name": "Třetí skoba pro Kocoura",
+                        "originalName": "Třetí skoba pro Kocoura",
+                        "availableFrom": 1758803700000,
+                        "availableTo": 1760372400000,
+                        "description": "Krimifilm ČSR (1983). Jeden z členů turistického oddílu objeví v jeskyni na vrcholu skály mrtvolu neznámého muže. Když dorazí na místo policie, vyklube se z mrtvoly spící archivář místního zámku. Chlapec ale trvá na tom, že v jeskyni skutečně ležela mrtvola, a rozhodne se pátrat na vlastní pěst.\n\nČlenové turistického oddílu z malebného jihomoravského městečka trénují horolezecké dovednosti v blízkých skalách. Když se však první dva, Ivan Kočička řečený Kocour s kamarádem Jožinem, dostanou na vrchol skalní věže zvané Hláska, objeví Kocour v jeskyni na vrcholu druhé skály, spojené s Hláskou chatrným můstkem, mrtvolu neznámého muže. Poté, co na místo dorazí bezpečnost, „vyklube se“ z mrtvoly spící archivář Hromada, který tvrdí, že je amatérský entomolog a v jeskyni usnul. Všichni mu věří, jen Kocour trvá na tom, že v jeskyni ležela mrtvola. Stane se terčem posměchu, a tak se rozhodne pátrat na vlastní pět. Zatímco se znovu vydává na Hlásku, začíná policie vyšetřovat loupež na místním zámku Kotově. Zatímco policisté marně hledají lupiče, Kocour, který si uvědomil souvislost mezi mrtvolou a loupeží, se rozhodne na lupiče nastražit past…",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109931670/categories/img/sizes/300x169/canvas/300x169/109931670.jpg",
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 72,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDgwNTQz",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Dobrodružný",
+                                            "Rodinný"
+                                        ],
+                                        "playTime": 6000000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NDgwMTA4OQ",
+                        "aggregationId": "QWdncmVnYXRpb246NDgwMTA4OQ",
+                        "name": "Elysium",
+                        "originalName": "Elysium",
+                        "availableFrom": 1758065700000,
+                        "availableTo": 1760407800000,
+                        "description": "Sci-fi drama USA (2013). V roce 2154 existují dva druhy lidí: velmi bohatí, kteří žijí na luxusní kosmické stanici s názvem Elysium a zbytek, živořící na přelidněné zničené Zemi. Jen jediný člověk může do rozděleného světa vrátit rovnoprávnost.\n\nV roce 2154 existují dva druhy lidí: velmi bohatí, kteří žijí na nedotčené umělé kosmické stanici s názvem Elysium, a zbytek, živořící na přelidněné zničené Zemi. Tajemnice Delacourtová (Jodie Fosterová) je ochotna udělat cokoli, aby pro obyvatele Elysia zůstal zachován jejich luxusní životní styl. A naopak lidé na Zemi jsou ochotni udělat cokoli, aby se jim povedlo získat místo na Elysiu. Max (Matt Damon) se zapojí do nebezpečné operace, která by mohla přinést rovnost dvou polarizovaných světů.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/110122201/categories/img/sizes/300x169/canvas/300x169/110122201.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1100/categories/img/sizes/300x169/canvas/300x169/1758066900.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1100/categories/img/sizes/300x169/canvas/300x169/1758068400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1100/categories/img/sizes/300x169/canvas/300x169/1758066600.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1100/categories/img/sizes/300x169/canvas/300x169/1758067200.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1100/categories/img/sizes/300x169/canvas/300x169/1758068100.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 72,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDc5NjQ2",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Sci-Fi",
+                                            "Drama"
+                                        ],
+                                        "playTime": 6600000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246MzcxMjIxNQ",
+                        "aggregationId": "QWdncmVnYXRpb246MzcxMjIxNQ",
+                        "name": "Chappie",
+                        "originalName": "Chappie",
+                        "availableFrom": 1758902400000,
+                        "availableTo": 1760224800000,
+                        "description": "Akční sci-fi thriller USA/JAR (2015). V nepříliš vzdálené budoucnosti dohlíží na dodržování pořádku mechanické policejní jednotky. Nyní se jim ale lidé začínají bránit. Když dojde k odcizení a přeprogramování jednoho z policejních droidů, stane se robot jménem Chappie vůbec prvním robotem se schopností samostatného myšlení a cítění. Jak se jeho existence stává v očích mocných stále větší hrozbou pro celé lidstvo, nezastaví se tito před ničím, aby vynutili zachování statu quo a zajistili, aby byl Chappie současně i posledním robotem svého druhu.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/110170948/categories/img/sizes/300x169/canvas/300x169/110170948.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1000/categories/img/sizes/300x169/canvas/300x169/1758904200.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1000/categories/img/sizes/300x169/canvas/300x169/1758905400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1000/categories/img/sizes/300x169/canvas/300x169/1758903900.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1000/categories/img/sizes/300x169/canvas/300x169/1758903300.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1000/categories/img/sizes/300x169/canvas/300x169/1758905100.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 70,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDczNzky",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Krimi",
+                                            "Akční",
+                                            "Drama"
+                                        ],
+                                        "playTime": 9000000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTEwMDc0Mg",
+                        "aggregationId": "QWdncmVnYXRpb246NTEwMDc0Mg",
+                        "name": "Tajná dohoda",
+                        "originalName": "Tajná dohoda",
+                        "availableFrom": 1758929700000,
+                        "availableTo": 1759539600000,
+                        "description": "Akční film USA (2008).",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109781662/categories/img/sizes/112x200/canvas/112x200/109781662.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1130/categories/img/sizes/250x200/canvas/250x200/1758483900.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1130/categories/img/sizes/250x200/canvas/250x200/1758481500.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1130/categories/img/sizes/250x200/canvas/250x200/1758481800.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1130/categories/img/sizes/250x200/canvas/250x200/1758483000.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1130/categories/img/sizes/250x200/canvas/250x200/1758482700.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 67,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDYxNzI2",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Akční"
+                                        ],
+                                        "playTime": 5100000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTEyNjcyNA",
+                        "aggregationId": "QWdncmVnYXRpb246NTEyNjcyNA",
+                        "name": "Timecop",
+                        "originalName": "Timecop",
+                        "availableFrom": 1758911100000,
+                        "availableTo": 1760569800000,
+                        "description": "Akční film USA (1994). Roku 2004 je cestování časem snadné jako otevřít ledničku . Jenže vracet se do minulosti je zakázané, ne aby lidé nemohli prožít svých patnáct minut slávy či uskutečnit svůj americký sen, ale protože tyto změny by mohly změnit přítomnost i budoucnost. Proto vláda USA vytvořila TEC, Jednotku pro kontrolu času. A Max Walker je jedním z jejích nejlepších agentů. A když zjistí, že kandidát na příštího prezidenta USA senátor Aaron McComb shání peníze na předvolební kampaň spekulacemi s pozemky o desítky let dřív, než budou mít nějakou cenu, rozhodne se jednat. Jenže senátor je nebezpečnější, než vypadá.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/110041133/categories/img/sizes/300x169/canvas/300x169/110041133.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758912300.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758912000.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758911400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758911700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758913800.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 66,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDgyNjg0",
+                                        "audience": "OVER_18",
+                                        "genres": [
+                                            "Akční"
+                                        ],
+                                        "playTime": 5400000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NDYxOTEzNg",
+                        "aggregationId": "QWdncmVnYXRpb246NDYxOTEzNg",
+                        "name": "Babylon A.D.",
+                        "originalName": "Babylon A.D.",
+                        "availableFrom": 1758139200000,
+                        "availableTo": 1759887300000,
+                        "description": "Akční drama Fr. (2008). Šéf ruské mafie Gorsky , který má pod kontrolou celou východní Evropu, vydává velmi riskantní rozkaz: eskortovat nebezpečnou ženu Auroru z Ruska do New Yorku. Zkušený žoldák Toorop vybojoval už mnoho soubojů a přežil války, které devastovaly svět od počátku 21. století. Právě on musí mladou dívku a její sestru Rebeku dopravit do cíle, v tichosti a hlavně bezpečně. Aurora se během transportu chová podezřele. Jak je možné, že dívka dokáže řídit starou ruskou ponorku, umí plynně 19 jazyků a zná věci, které se nikdy neučila? Je infikována geneticky vytvořeným virem, který by možná mohl v budoucnu způsobit vyhynutí lidské rasy…",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109651837/categories/img/sizes/300x169/canvas/300x169/109651837.jpg",
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 65,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDQ2MTI3",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Akční",
+                                            "Drama"
+                                        ],
+                                        "playTime": 5700000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NDgyMTMyOA",
+                        "aggregationId": "QWdncmVnYXRpb246NDgyMTMyOA",
+                        "name": "Benga v záloze",
+                        "originalName": "Benga v záloze",
+                        "availableFrom": 1758913200000,
+                        "availableTo": 1759526100000,
+                        "description": "Akční krimikomedie USA (2010). Ulice New Yorku dnem i nocí střeží dva drsní a ostřílení detektivové, Christopher Danson a P. K. Highsmith. Oba ale na vrcholu své kariéry náhle umírají. Dokážou je někteří z jejich kolegů nahradit? Policejní úředník Allen Gamble a jeho všemi opovrhovaný parťák Terry Hoitz se o to každopádně pokusí...\n\nV ulicích New Yorku se na hranici zákona snaží balancovat dva neohrožení, ale velmi drsní policisté Danson a Highsmith. Zná je už celé město, jedni jimi pohrdají, jiní je obdivují. Jejich pravým opakem jsou kolegové Terry Hoitz a Allen Gamble, kteří se ale kvůli papírování do ulic prakticky nedostanou. Oba se stávají terčem každodenních posměšků a všichni jimi otevřeně opovrhují. Když během policejní akce Danson a Highsmith tragicky umírají, rozhodne se Terry, že je s Allenem nahradí. Terry se zbraní v ruce přinutí Allena, aby vstal od psacího stolu a vyrazil s ním do akce. Krátce poté dojde k přestřelce mezi překupníky kokainu. Terry Allena vyprovokuje k riskantní jízdě, a tak se Allen vřítí na místo činu, rozmetá zabavený kokain a přejede tělo zastřeleného překupníka. A na problémy je hned zaděláno... USA 2010, akční.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109781639/categories/img/sizes/300x169/canvas/300x169/109781639.jpg",
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 65,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDYxNzI0",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Akční"
+                                        ],
+                                        "playTime": 8100000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTExNzA2NQ",
+                        "aggregationId": "QWdncmVnYXRpb246NTExNzA2NQ",
+                        "name": "Tuxedo",
+                        "originalName": "Tuxedo",
+                        "availableFrom": 1758736800000,
+                        "availableTo": 1760490000000,
+                        "description": "Akční sci-fi komedie USA (2002). Jimmy Tong je obyčejný taxikář, který získá místo osobního šoféra. Když si obleče superšpiónský oblek za dvě miliardy dolarů, nechtěně se promění v úžasného tajného agenta.\n\nŠaty dělají superšpióna, alespoň v této dynamické akční komedii. Taxikář Jimmy Tong je dobrák od kosti, ale průšvihy se na něj lepí. Steena, společnice multimilionáře Clarka Devlina mu nabídne práci šoféra Devlinovy limuzíny. Když Devlin po záhadné nehodě skončí v nemocnici, Tong se doví, že jeho nový šéf má tajemství. Pokud se zrovna nevěnuje velkým finančním machinacím, působí Devlin jako tajný agent výzvědné služby CSA. Za veleúspěšnou špiónskou kariéru vděčí Devlin svému značkovému smokingu, vybavenému množstvím speciálních vynálezů, které z něho dělají supermoderní bojový stroj. Tong si smoking obleče, a rázem se promění v mistra bojových umění. Převezme práci po Devlinovi a zjistí, že agent ke svým zraněním nepřišel náhodou. Při pronásledování několika mezinárodních superpadouchů, kteří chtějí získat vládu nad světem, musí Tong spolupracovat s novou Devlinovou partnerkou a čerstvou agentkou CSA Del Blaineovou, jíž nový úkol zamotá hlavu stejně jako Tongovi. The Tuxedo je celovečerním debutem režiséra Kevina Donovana, který získal mezinárodní uznání za práci v tevizní reklamě.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109994365/categories/img/sizes/300x169/canvas/300x169/109994365.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1032/categories/img/sizes/250x200/canvas/250x200/1758738300.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1032/categories/img/sizes/250x200/canvas/250x200/1758737700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1032/categories/img/sizes/250x200/canvas/250x200/1758737100.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1032/categories/img/sizes/250x200/canvas/250x200/1758737400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1032/categories/img/sizes/250x200/canvas/250x200/1758739200.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 64,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDc2NzM3",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Akční",
+                                            "Komedie"
+                                        ],
+                                        "playTime": 7200000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTExMjI4MQ",
+                        "aggregationId": "QWdncmVnYXRpb246NTExMjI4MQ",
+                        "name": "Malý indián ve městě",
+                        "originalName": "Malý indián ve městě",
+                        "availableFrom": 1758625800000,
+                        "availableTo": 1760170500000,
+                        "description": "Dobrodružný film Fr. (1994). Stéphane je úspěšný burzovní makléř. Do dneška nepochopil, proč od něj jednoho dne žena beze slova odešla. A teď se chce rozvést a musí za svou ženou do amazonských pralesů, kde nyní žije. O tom, že má třináctiletého syna, neměl ani potuchy. Chlapec se jmenuje Mimi Siku, což v překladu znamená něco jako „kočičí chcanky\". Jména si totiž děti v indiánské vesnici Lipo Lipo vybírají samy, když jsou jim čtyři roky. Stéphane má sebou sice mobilní telefon a notebook s anténou, ale ve vesnici Lipo Lipo plyne čas jinak než na burze v Paříži, elektrickou zástrčku tam jen sotva najde a o tom, co je skutečně důležité, mají indiáni zcela jasno. NO_nPVR.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109847111/categories/img/sizes/300x169/canvas/300x169/109847111.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758627300.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758626100.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758626700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758627000.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758627900.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 63,
+                                "scale": "PERCENT",
+                                "default": true,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDcwNjMx",
+                                        "audience": "OVER_12",
+                                        "genres": [
+                                            "Dobrodružný"
+                                        ],
+                                        "playTime": 5700000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTExNTMzMw",
+                        "aggregationId": "QWdncmVnYXRpb246NTExNTMzMw",
+                        "name": "Poslední z vyvolených",
+                        "originalName": "Poslední z vyvolených",
+                        "availableFrom": 1758765600000,
+                        "availableTo": 1759889400000,
+                        "description": "Akční film Švéd./VB (2021). Po tom, čo civilizácia podľahne smrtiacej pandémii a jeho žena je zavraždená, John Wood , bývalý vojak špeciálnych jednotiek, opustí vojenskú službu a stane sa pustovníkom v severskej divočine. Po rokoch sa na jeho prahu objaví zranená žena Maria Johnsonová . Bola pokusným králikom v laboratóriu, ktoré sa snažilo nájsť vakcínu, ktorá by zachránila ľudstvo. Jej prenasledovatelia veria, že jej krv je kľúčom k celosvetovej liečbe. John zistí, že Mariiným prenasledovateľom nie je nikto iný ako veliteľ Stone , muž, ktorý pred niekoľkými rokmi zavraždil jeho ženu, a neváha jej preto pomôcť..",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": null,
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758767400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758766500.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758767100.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758766200.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758768000.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDUwMjg5",
+                                        "audience": "OVER_18",
+                                        "genres": [
+                                            "Akční"
+                                        ],
+                                        "playTime": 5100000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTExNTMzMg",
+                        "aggregationId": "QWdncmVnYXRpb246NTExNTMzMg",
+                        "name": "Torrente 2 - mise v Marbelle",
+                        "originalName": "Torrente 2 - mise v Marbelle",
+                        "availableFrom": 1758744000000,
+                        "availableTo": 1759711500000,
+                        "description": "Akční komedie Šp. (2001). Hrdina španělského filmu, bývalý policista Torrente se přestěhoval do letoviska Marbella. Protože přišel o všechny peníze, nezbývá mu, než se vrátit ke své někdejší profesi. Při vyšetřování jednoho případu narazí na horkou stopu - městečku hrozí teroristický útok raketovými střelami, v jehož pozadí stojí zločinec Spinelli. Torrente a jeho parťák Cuco si musejí pospíšit, než bude pozdě. Film natočil režisér a představitel titulní postavy Santiago Segura.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109883996/categories/img/sizes/112x200/canvas/112x200/109883996.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758746400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758746700.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758746100.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758747000.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1160/categories/img/sizes/300x169/canvas/300x169/1758744300.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDc0NjU3",
+                                        "audience": "OVER_18",
+                                        "genres": [
+                                            "Akční",
+                                            "Komedie"
+                                        ],
+                                        "playTime": 5700000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTA5ODMyOA",
+                        "aggregationId": "QWdncmVnYXRpb246NTA5ODMyOA",
+                        "name": "Hunger Games: Síla vzdoru 1. část",
+                        "originalName": "Hunger Games: Síla vzdoru 1. část",
+                        "availableFrom": 1758391800000,
+                        "availableTo": 1760034900000,
+                        "description": "Akční film USA (2014). Katniss Everdeenová prožívá nejtěžší období svého života. Ačkoli z Her čtvrtstoletí jakžtakž vyvázla se zdravou kůží a máma se sestrou jsou v bezpečí, její starosti ještě neskončily. Capitol srovnal se zemí Dvanáctý obvod, zahynuly tisíce lidí a Katniss pronásleduje pocit viny. Navíc Peeta Mellark, její partner z Her, zůstal v rukou nepřátel. Na čelo odboje se postavil Třináctý obvod, i když jen donedávna se o jeho existenci téměř nic nevědělo. Válka přináší oběti na obou stranách, rozdíly mezi dobrem a zlem se stále více stírají. Vítězství se sice přiklání na stranu rebelů, ale konec je stále v nedohlednu. Krveprolití může zastavit pouze Katniss. Pokud chce zachránit Peetu, zabránit dalšímu maření životů, porazit Sídlo a nenáviděného prezidenta Snowa, musí se znovu chopit symbolu Reprodrozda. Opět zjišťuje, že o svém osudu nerozhoduje sama, ale do jisté míry se stává nástrojem v mocenském souboji. A stále nevyřešila dilema, kterému ze dvou nejbližších přátel patří její city ..",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109749772/categories/img/sizes/300x169/canvas/300x169/109749772.jpg",
+                            "screenshots": [
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758392400.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758394500.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758393900.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758394200.jpg",
+                                "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/1200/categories/img/sizes/300x169/canvas/300x169/1758392100.jpg"
+                            ],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDU4NDU5",
+                                        "audience": "OVER_12",
+                                        "genres": [
+                                            "Akční"
+                                        ],
+                                        "playTime": 6900000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTEwMTU4MA",
+                        "aggregationId": "QWdncmVnYXRpb246NTEwMTU4MA",
+                        "name": "Světová invaze",
+                        "originalName": "Světová invaze",
+                        "availableFrom": 1758477600000,
+                        "availableTo": 1759971300000,
+                        "description": "Akční film USA (2011). Vědci zpozorují na oběžné dráze shluk blížících se meteoritů, z nichž se ale po jejich dopadu do oceánu stanou útočné vesmírné lodě. Z moře začnou vystupovat mimozemská monstra, která začnou likvidovat vše, co jim přijde do cesty. Většina měst padla, v Los Angeles se ale skupina mariňáků pod vedením seržanta Nantze rozhodla bojovat až do konce...\n\nNámořní seržant Michael Nantz slouží v armádě už dvacet let, při poslední akci v Iráku ale přišel o celou jednotku a povídá se, že to byla jeho vina. V důsledku toho se chystá odejít do výslužby. Ještě má ale dokončit výcvik poslední skupiny budoucích mariňáků, kterým se nemohlo přihodit nic horšího, než že budou bojovat s nepředvídatelným a vysoce nebezpečným nepřítelem z vesmíru. Získání profesních ostruh se změní v takřka sebevražednou misi. Vědci totiž zpozorují na oběžné dráze shluk blížících se meteoritů, z nichž se ale po jejich dopadu do oceánu stanou útočné vesmírné lodě. Z moře začnou vystupovat mimozemská monstra, která začnou likvidovat vše, co jim přijde do cesty. Během několika málo hodin se všechny důležité přímořské metropole promění v ruiny a Los Angeles se stává posledním místem možného vzdoru.",
+                        "type": "MOVIE",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109691318/categories/img/sizes/300x169/canvas/300x169/109691318.jpg",
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [
+                            {
+                                "type": "PERCENT",
+                                "value": 63,
+                                "scale": "PERCENT",
+                                "default": false,
+                                "__typename": "Rating"
+                            }
+                        ],
+                        "entities": {
+                            "edges": [
+                                {
+                                    "node": {
+                                        "id": "RXBnOjI2NDUwNjg3",
+                                        "audience": "NOT_RATED",
+                                        "genres": [
+                                            "Akční"
+                                        ],
+                                        "playTime": 7800000,
+                                        "resolution": null,
+                                        "year": 0,
+                                        "price": null,
+                                        "__typename": "Epg"
+                                    },
+                                    "__typename": "EntityEdge"
+                                }
+                            ],
+                            "__typename": "EntityConnection"
+                        },
+                        "__typename": "EntityAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                },
+                {
+                    "node": {
+                        "id": "QWdncmVnYXRpb246NTEwMTA1Mw",
+                        "aggregationId": "QWdncmVnYXRpb246NTEwMTA1Mw",
+                        "name": "D’Artagnanova dcera",
+                        "originalName": "D’Artagnanova dcera",
+                        "availableFrom": 1759083000000,
+                        "availableTo": 1760304900000,
+                        "description": "Dobrodružný film USA/Chorv./N (2004). D’Artagnanova dcera Valentýna a tři synové tří legendárních mušketýrských spolubojovníků jejího otce se musí spojit, aby zachránili unesenou snoubenku krále Ludvíka XIV.",
+                        "type": "SERIES",
+                        "purchased": false,
+                        "price": null,
+                        "media": {
+                            "landscape": "https://cnt01.cho01.iptv.grapesc.cz/contentserver/contents/109881343/categories/img/sizes/300x169/canvas/300x169/109881343.jpg",
+                            "screenshots": [],
+                            "__typename": "Media"
+                        },
+                        "userTags": [],
+                        "ratings": [],
+                        "__typename": "SeriesAggregation"
+                    },
+                    "__typename": "AggregationEdge"
+                }
+            ],
+            "__typename": "AggregationConnection"
+        }
+    }
+}
